@@ -1,0 +1,34 @@
+{
+  "name": "Movimenta",
+  "iconURL": "https://raw.githubusercontent.com/gbxwq/movimenta-app/main/icon.png",
+  "tintColor": "#4FE3C1",
+  "apps": [
+    {
+      "name": "Movimenta",
+      "bundleIdentifier": "br.com.movimenta.app",
+      "developerName": "gbxwq",
+      "subtitle": "Anota os seus gastos por você",
+      "localizedDescription": "Registra compras e Pix a partir dos avisos do banco e ajuda a cuidar do mês: limites, contas e metas.",
+      "iconURL": "https://raw.githubusercontent.com/gbxwq/movimenta-app/main/icon.png",
+      "tintColor": "#4FE3C1",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "5",
+          "date": "2026-12-16T02:36:51Z",
+          "localizedDescription": "Versão 1.0 (5).",
+          "downloadURL": "https://github.com/gbxwq/movimenta-app/releases/download/v1.0-5/Movimenta.ipa",
+          "size": 683312,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "O Face ID protege suas finanças quando o app é aberto."
+        }
+      }
+    }
+  ],
+  "news": []
+}
