@@ -8,10 +8,19 @@
       "bundleIdentifier": "br.com.movimenta.app",
       "developerName": "gbxwq",
       "subtitle": "Seus gastos, treinos e caminhos",
-      "localizedDescription": "Registra compras e Pix a partir dos avisos do banco e ajuda a cuidar do mês: limites, contas e metas. Também guarda treinos, mostra seus passos e tem mapa.",
+      "localizedDescription": "Registra compras e Pix a partir dos avisos do banco e ajuda a cuidar do mês: limites, contas e metas. Também guarda treinos, passos e água, e tem mapa.",
       "iconURL": "https://raw.githubusercontent.com/gbxwq/movimenta-app/main/icon.png",
       "tintColor": "#4FE3C1",
       "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "16",
+          "date": "2026-12-17T18:06:22Z",
+          "localizedDescription": "Versão 1.0 (16).",
+          "downloadURL": "https://github.com/gbxwq/movimenta-app/releases/download/v1.0-16/Movimenta.ipa",
+          "size": 4640859,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0",
           "buildVersion": "15",
@@ -90,7 +99,7 @@
         "privacy": {
           "NSFaceIDUsageDescription": "O Face ID protege suas finanças quando o app é aberto.",
           "NSLocationWhenInUseUsageDescription": "O mapa usa sua localização para mostrar onde você está e calcular o caminho.",
-          "NSMotionUsageDescription": "A aba Treino mostra os passos que o iPhone já conta."
+          "NSMotionUsageDescription": "A aba Treino mostra os passos que o iPhone já conta e guarda o total de cada dia aqui."
         }
       }
     }
