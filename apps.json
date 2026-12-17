@@ -14,6 +14,15 @@
       "versions": [
         {
           "version": "1.0",
+          "buildVersion": "11",
+          "date": "2026-12-17T11:50:26Z",
+          "localizedDescription": "Versão 1.0 (11).",
+          "downloadURL": "https://github.com/gbxwq/movimenta-app/releases/download/v1.0-11/Movimenta.ipa",
+          "size": 842558,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "1.0",
           "buildVersion": "8",
           "date": "2026-12-16T20:55:13Z",
           "localizedDescription": "Versão 1.0 (8).",
