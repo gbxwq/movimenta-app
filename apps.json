@@ -14,6 +14,15 @@
       "versions": [
         {
           "version": "1.0",
+          "buildVersion": "14",
+          "date": "2026-12-17T15:44:28Z",
+          "localizedDescription": "Versão 1.0 (14).",
+          "downloadURL": "https://github.com/gbxwq/movimenta-app/releases/download/v1.0-14/Movimenta.ipa",
+          "size": 4370073,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "1.0",
           "buildVersion": "12",
           "date": "2026-12-17T13:00:43Z",
           "localizedDescription": "Versão 1.0 (12).",
@@ -70,7 +79,8 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSFaceIDUsageDescription": "O Face ID protege suas finanças quando o app é aberto."
+          "NSFaceIDUsageDescription": "O Face ID protege suas finanças quando o app é aberto.",
+          "NSLocationWhenInUseUsageDescription": "O mapa usa sua localização para mostrar onde você está e calcular o caminho."
         }
       }
     }
