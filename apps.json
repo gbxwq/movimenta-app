@@ -8,10 +8,19 @@
       "bundleIdentifier": "br.com.movimenta.app",
       "developerName": "gbxwq",
       "subtitle": "Seus gastos, treinos e caminhos",
-      "localizedDescription": "Registra compras e Pix a partir dos avisos do banco e ajuda a cuidar do mês: limites, contas e metas. Também guarda treinos, passos, água e alimentação, e tem mapa.",
+      "localizedDescription": "Registra compras e Pix a partir dos avisos do banco e ajuda a cuidar do mês: limites, contas e metas. Também guarda treinos, passos, água e alimentação, tem mapa e faz cópia no seu Google Drive.",
       "iconURL": "https://raw.githubusercontent.com/gbxwq/movimenta-app/main/icon.png",
       "tintColor": "#4FE3C1",
       "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "19",
+          "date": "2026-12-18T14:14:23Z",
+          "localizedDescription": "Versão 1.0 (19).",
+          "downloadURL": "https://github.com/gbxwq/movimenta-app/releases/download/v1.0-19/Movimenta.ipa",
+          "size": 5024153,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0",
           "buildVersion": "18",
